@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "PantryFork",
+    "slug": "pantryfork",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2D6A4F"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.pantryfork.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "PantryFork needs camera access to scan your pantry and identify food items.",
+        "NSPhotoLibraryUsageDescription": "PantryFork needs photo access to scan images from your gallery."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2D6A4F"
+      },
+      "package": "com.pantryfork.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-splash-screen",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "PantryFork needs access to your photos to scan pantry images.",
+          "cameraPermission": "PantryFork uses the camera to scan your pantry."
+        }
+      ]
+    ]
+  }
+}
